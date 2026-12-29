@@ -32,6 +32,11 @@
   ],
   "projects": [
     {
+      "client": "Zalando SE",
+      "description": "Fullstack development implementing multi-tenancy in the purchasing platform, using Kotlin, Spring Boot, PostgreSQL, React and Kubernetes",
+      "link": "https://www.zalando.de"
+    },
+    {
       "client": "Universal Music / Deutsche Grammophon",
       "description": "Green-field development of an audio-/vod-/live-streaming platform using Elixir, Phoenix, Ecto, Oban, Next.JS, AWS, Typescript, Node",
       "link": "http://www.stage-plus.com"
@@ -118,6 +123,9 @@
     "Webpack, Rollup, Parcel",
     "Elixir, Phoenix, Ecto, Oban, Absinthe",
     "Kotlin, Java",
+    "Spring Boot, jOOQ, Hibernate, PostgreSQL",
+    "Kubernetes, Docker, Terraform",
+    "Open Policy Agent, OpenTelemetry",
     "AWS Lambda, Step Functions & ecosystem",
     "Styles: Latest CSS, Tailwind, CSS-in-JS, Styled Components, CSS Modules, BEM, PostCSS, SASS",
     "Testing: Playwright, Vitest, Jest, Cypress, Testcafe",
