@@ -6,7 +6,7 @@ module.exports = {
     return {
       '/': { page: '/' },
       '/impress': { page: '/impress' },
-      '/impressum': { page: '/impress' },
+      '/impressum': { page: '/impressum' },
     }
   },
 }
