@@ -63,6 +63,9 @@ typings/
 # Static Export-Folder
 out
 
+# Wrangler (Cloudflare) local state
+.wrangler
+
 # IDE settings
 .idea/
 .vscode/

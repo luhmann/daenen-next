@@ -1,0 +1,12 @@
+{
+  "$schema": "https://unpkg.com/wrangler@4.177.0/config-schema.json",
+  "name": "daenen4",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  // The privacy notice promises that visits are not logged.
+  "observability": { "enabled": false },
+  "assets": {
+    "directory": "./out",
+    "not_found_handling": "404-page",
+  },
+}
