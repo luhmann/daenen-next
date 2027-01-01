@@ -28,5 +28,5 @@ All data is held in the `json`-files in the `data`-directory. Take note how the 
 
 ## Deployment
 
-An updated version is automatically deployed into production whenever you commit into `master`.
-Tests are run and will stop you if you break any fundamental functionality, but make sure that things look good. Cloudfront-Caches are automatically purged when you deploy, which after a while costs money, so bundle your commits
+An updated version is automatically deployed to Cloudflare Workers whenever you commit into `master`.
+Tests are run and will stop you if you break any fundamental functionality, but make sure that things look good.
