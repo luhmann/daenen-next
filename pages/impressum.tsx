@@ -47,11 +47,11 @@ const ImpressPage = ({ gradient }: ImpressPageProps) => (
         Informationen, die Ihr Browser automatisch bei jeder Anfrage mitsendet
         (IP-Adresse, URL der angefragten Seite, der verwendete Browser,
         Zeitstempel des Abrufes), werden zur sicheren Auslieferung der Seite von
-        unseren Dienstleistern Cloudflare, Inc. und Amazon Web Services (AWS) in
-        unserem Auftrag verarbeitet. Rechtsgrundlage ist unser berechtigtes
-        Interesse an einem sicheren und zuverlässigen Betrieb der Seite (Art. 6
-        Abs. 1 lit. f DSGVO). Dabei können Daten in die USA übermittelt werden.
-        Cloudflare ist nach dem EU-U.S. Data Privacy Framework zertifiziert.
+        unserem Dienstleister Cloudflare, Inc. in unserem Auftrag verarbeitet.
+        Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und
+        zuverlässigen Betrieb der Seite (Art. 6 Abs. 1 lit. f DSGVO). Dabei
+        können Daten in die USA übermittelt werden. Cloudflare ist nach dem
+        EU-U.S. Data Privacy Framework zertifiziert.
         <br />
         <br />
         Cloudflare kann diese Daten vorübergehend in Protokollen speichern und
